@@ -6,10 +6,10 @@
 // 4. Commitment to completing the course. 
 
 
-let hasComputer= "yes";
-let knowsHTMLCSS= "yes";
-let passedHSC= "no";
-let committedToCourse= "yes";
+let hasComputer= prompt("Do you have a computer? (yes/no)");
+let knowsHTMLCSS= prompt("Do you know HTML and CSS? (yes/no)");
+let passedHSC= prompt("Have you passed HSC? (yes/no)");
+let committedToCourse= prompt("Are you committed to completing the course? (yes/no)");
 
 if (hasComputer === "yes"){
     if (knowsHTMLCSS === "yes"){
